@@ -165,11 +165,9 @@ def find_duplicates_sort(emails):
 # fixed output of double the input or less as far as memory is concerned.
 
 # 64 GB RAM → I would choose O(n) because the system can handle double the
-# output efficiently. We could even maybe consider using O(n**2) but that over
-# time may not be the best solution and should be used with extreme caution.
-# only if severe constraints are in place. In our particular approach I would
-# use the set version as it is faster. We may be using more memory but we have
-# the flexibility here for such a thing.
+# output efficiently. In our particular approach I would use the set version as
+# it is faster. We may be using more memory but we have the flexibility here
+# for such a thing.
 
 
 def benchmark(func, data, label):
